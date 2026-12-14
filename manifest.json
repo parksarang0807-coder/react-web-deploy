@@ -1,0 +1,24 @@
+{
+  "format": "gzip-glb",
+  "source": "models/explore/render.glb",
+  "sourceBytes": 189289588,
+  "sourceSHA256": "77ccac30cee1f459cce961d2e3d8351068278d1561b96c63a7387bba21780c8e",
+  "decodedBytes": 173857552,
+  "decodedSHA256": "12fc4411900ee1f694035f0ad0a941c4f78f9113bb0f302d73f28cc705435639",
+  "downloadBytes": 99635053,
+  "compressedSHA256": "ffcba428b66e32a13accb175a99183ebd0a571fceb0967a7d820363e94ad50ae",
+  "deduplicatedBytes": 15417615,
+  "verifiedBufferViews": 12946,
+  "nodes": 3740,
+  "meshCount": 3216,
+  "geometryRemoved": 0,
+  "imagesChanged": 0,
+  "qualityChanged": false,
+  "parts": [
+    "render.glb.pack.part00",
+    "render.glb.pack.part01",
+    "render.glb.pack.part02",
+    "render.glb.pack.part03",
+    "render.glb.pack.part04"
+  ]
+}

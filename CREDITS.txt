@@ -1,0 +1,5 @@
+Soso voice: ElevenLabs (https://elevenlabs.io)
+Voice: 안전 선생님 - 발랄한 마스코트; Eleven v4; stability 50, similarity 75.
+Generated through the account UI with free credits; noncommercial use only under the applicable free-plan terms.
+https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform
+No API credentials are included. Playback is local, at original pitch and speed.
